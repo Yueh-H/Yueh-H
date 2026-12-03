@@ -19,4 +19,4 @@ I build software for trapped-ion experiments, connecting experiment requests and
 
 I bring hands-on trapped-ion control experience and am interested in contributing to reliable control software for scalable quantum systems.
 
-[Portfolio](https://yueh-h.github.io/trapped-ion-systems-engineering/) · [Google Scholar](https://scholar.google.com/citations?user=HxzfXY4AAAAJ&hl=en)
+[Portfolio](https://trapped-ion-systems-engineering.pages.dev/) · [Google Scholar](https://scholar.google.com/citations?user=HxzfXY4AAAAJ&hl=en)
