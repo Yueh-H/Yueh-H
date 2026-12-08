@@ -1,11 +1,11 @@
 # Jen-Yueh Hsiao
 
-### Quantum Control Software Engineer · Trapped-Ion Systems
+### Quantum Control Systems Engineer · Trapped-Ion Systems
 **Python · ARTIQ · experiment automation · hardware/software integration**
 
 [Portfolio](https://trapped-ion-systems-engineering.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/jen-yueh-hsiao-854448199) · [Google Scholar](https://scholar.google.com/citations?user=HxzfXY4AAAAJ&hl=en)
 
-I build software for trapped-ion experiments at Hon Hai (Foxconn) Research Institute, connecting experiment requests and orchestration to deterministic control, monitoring, calibration, analysis, and traceable results. My work sits at the boundary between experimental physics and control systems, and I'm interested in applying that experience to scalable quantum-computer platforms.
+I build experiment-control software for trapped-ion systems at Hon Hai (Foxconn) Research Institute — from experiment-submission APIs down to deterministic ARTIQ sequences on Kasli-SoC hardware, with calibration, monitoring, and run records that trace every result back to its inputs.
 
 ## Selected work
 
