@@ -5,14 +5,14 @@
 
 [Portfolio](https://trapped-ion-systems-engineering.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/jen-yueh-hsiao-854448199) · [Google Scholar](https://scholar.google.com/citations?user=HxzfXY4AAAAJ&hl=en)
 
-I build experiment-control software for trapped-ion systems at Hon Hai (Foxconn) Research Institute — from experiment-submission APIs down to deterministic ARTIQ sequences on Kasli-SoC hardware, with calibration, monitoring, and run records that trace every result back to its inputs.
+I build experiment-control software for trapped-ion systems at Hon Hai (Foxconn) Research Institute — from experiment-submission APIs down to deterministic ARTIQ sequences on Kasli-SoC hardware, with calibration, monitoring, and run records that trace every result back to its inputs. I run this stack on physical trapped ions with PMT photon counting, not only in simulation.
 
 ## Selected work
 
 | Project | What it shows |
 |---|---|
 | **[Trapped-Ion Systems Engineering](https://trapped-ion-systems-engineering.pages.dev/)** | Public portfolio: a traceable OpenQASM-to-PMT reference path, architecture, verification lanes, and calibration evidence. |
-| **[Trapped-ion Control Stack](https://github.com/Yueh-H/trapped-ion-control-stack)** | Python reference platform for experiment control: typed requests, preflight checks, compilation and execution adapters, scans, calibration, APIs and monitoring, analysis, and traceable run records. Separates software simulation and electrical emulation from physical-ion verification. |
+| **[Trapped-ion Control Stack](https://github.com/Yueh-H/trapped-ion-control-stack)** | Python reference platform for experiment control: typed requests, preflight checks, compilation and execution adapters, scans, calibration, APIs and monitoring, analysis, and traceable run records. Sanitized public release of the stack I run on physical trapped ions; separates software simulation and electrical emulation from physical-ion evidence. |
 | **[Control Systems Case Study](https://github.com/Yueh-H/trapped-ion-systems-case-study)** | Concise, sanitized walkthrough of control architecture, adapter boundaries, failure handling, and verification evidence in an ARTIQ/Kasli-SoC context. |
 | **[single-qubit-RL](https://github.com/Yueh-H/single-qubit-RL)** | Code for my first-author paper on unentangled quantum reinforcement learning agents in OpenAI Gym. |
 
